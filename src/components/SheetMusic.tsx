@@ -46,6 +46,7 @@ export default function SheetMusic({ notes }: SheetMusicProps) {
               type="number"
               value={BPM}
               min="0"
+              max="300"
               onChange={(e) => setBPM(Number(e.target.value))}
             />
           </span>

@@ -7,6 +7,10 @@ export default function AudioRecorder() {
     <section className="AudioRecorder">
       <header>
         <h2 className="text-xl font-bold underline">Audio Recorder</h2>
+        <p>
+          Use this App to display what you play on a D irish tin whistle on
+          sheet music
+        </p>
       </header>
       <div className="Recorder">
         <button
