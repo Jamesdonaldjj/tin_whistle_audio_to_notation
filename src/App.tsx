@@ -2,11 +2,16 @@ import { useState } from "react";
 import reactLogo from "./assets/react.svg";
 import viteLogo from "./assets/vite.svg";
 import "./App.css";
+import AudioRecorder from "./components/AudioRecorder";
+import SheetMusic from "./components/SheetMusic";
 
 function App() {
   return (
     <>
-      <section id="center"></section>
+      <section id="center">
+        <AudioRecorder />
+        <SheetMusic />
+      </section>
 
       <div className="ticks"></div>
 
