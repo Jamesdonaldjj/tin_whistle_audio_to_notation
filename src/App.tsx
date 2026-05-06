@@ -1,16 +1,18 @@
 import { useState } from "react";
 import reactLogo from "./assets/react.svg";
+import { note, Scale } from "tonal";
 import viteLogo from "./assets/vite.svg";
 import "./App.css";
 import AudioRecorder from "./components/AudioRecorder";
 import SheetMusic from "./components/SheetMusic";
 
 function App() {
+  const Notes = Scale.get("D major").notes;
   return (
     <>
       <section id="center">
         <AudioRecorder />
-        <SheetMusic />
+        <SheetMusic notes={Notes} />
       </section>
 
       <div className="ticks"></div>
